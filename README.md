@@ -1,15 +1,22 @@
-<!--
-**X-Yunocchi-X/X-Yunocchi-X** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Yunocchi
 
-Here are some ideas to get you started:
+Software developer focused on systems programming, low-latency computing, and performance engineering.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=X-Yunocchi-X&langs_count=8&layout=donut-vertical)](https://github.com/anuraghazra/github-readme-stats)
+## Technical Focus
+
+- **High-Performance Systems** — Low-latency processing, concurrent programming, memory management, and CPU-level optimization.
+- **Networking & Infrastructure** — Network protocols, asynchronous I/O, cross-platform systems, and resource-efficient infrastructure.
+- **Compilers & Programming Languages** — Language semantics, compiler optimization, static analysis, and runtime design.
+- **Numerical Computing** — Numerical correctness, computational efficiency, and floating-point error analysis.
+
+## Languages & Tools
+
+![C++](https://img.shields.io/badge/C%2B%2B-334155?style=flat-square&logo=cplusplus&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-334155?style=flat-square&logo=rust&logoColor=white)
+![Python](https://img.shields.io/badge/Python-334155?style=flat-square&logo=python&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-334155?style=flat-square&logo=linux&logoColor=white)
+![LLVM](https://img.shields.io/badge/LLVM-334155?style=flat-square&logo=llvm&logoColor=white)
+
+---
+
+Harbin Institute of Technology · Software Engineering
