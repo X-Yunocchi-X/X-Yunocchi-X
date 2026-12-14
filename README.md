@@ -7,7 +7,6 @@ Software developer focused on systems programming, low-latency computing, and pe
 - **High-Performance Systems** — Low-latency processing, concurrent programming, memory management, and CPU-level optimization.
 - **Networking & Infrastructure** — Network protocols, asynchronous I/O, cross-platform systems, and resource-efficient infrastructure.
 - **Compilers & Programming Languages** — Language semantics, compiler optimization, static analysis, and runtime design.
-- **Numerical Computing** — Numerical correctness, computational efficiency, and floating-point error analysis.
 
 ## Languages & Tools
 
